@@ -1,8 +1,10 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import PageLayout from "@/components/layout/PageLayout";
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2, ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export default function SellPage() {
   return (
@@ -14,10 +16,13 @@ export default function SellPage() {
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed max-w-2xl mx-auto">
               Reach thousands of verified retailers across the country. We handle the logistics, payments, and technology so you can focus on what you do best—sourcing and supplying great products.
             </p>
-            <div className="mt-8 flex justify-center gap-4">
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-6 py-2.5 text-sm font-bold text-primary">
-                Onboarding coming soon for new vendors
-              </div>
+            <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+              <Link 
+                href="/signup"
+                className="flex h-14 items-center justify-center gap-2 rounded-full bg-primary px-10 text-base font-bold text-primary-foreground shadow-xl shadow-primary/20 transition-transform hover:scale-105 active:scale-95"
+              >
+                Sell on Bazar Mela <ArrowRight className="h-5 w-5" />
+              </Link>
             </div>
           </div>
 

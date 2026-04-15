@@ -1,1 +1,8 @@
-{}
+{
+  "/page": "app/page.js",
+  "/(customer)/browse/page": "app/(customer)/browse/page.js",
+  "/(customer)/cart/page": "app/(customer)/cart/page.js",
+  "/notifications/page": "app/notifications/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/_not-found/page": "app/_not-found/page.js"
+}

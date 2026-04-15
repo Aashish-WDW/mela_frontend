@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Shield } from "lucide-react";
 
 const Footer = () => (
-  <footer className="bg-[#111111] text-zinc-400 pb-10 pt-16 mt-16">
+  <footer className="bg-[#111111] text-zinc-400 pb-10 pt-16">
     <div className="container-ismart">
       <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
         <div className="lg:col-span-1">

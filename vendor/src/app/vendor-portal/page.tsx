@@ -159,7 +159,7 @@ export default function VendorPortalPage() {
             <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
               <Link href="/sell">
                 <button className="flex h-14 items-center justify-center gap-2 rounded-full bg-primary px-8 text-base font-bold text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:-translate-y-1">
-                  Become a Vendor <ArrowRight className="h-5 w-5" />
+                  Sell on Bazar Mela <ArrowRight className="h-5 w-5" />
                 </button>
               </Link>
             </div>
@@ -340,7 +340,7 @@ export default function VendorPortalPage() {
             </p>
             <Link href="/sell">
               <button className="mt-10 flex mx-auto h-14 items-center justify-center gap-2 rounded-full bg-primary-foreground px-10 text-base font-bold text-primary shadow-xl transition-transform hover:-translate-y-1">
-                Start Selling Today <ArrowRight className="h-5 w-5" />
+                Sell on Bazar Mela <ArrowRight className="h-5 w-5" />
               </button>
             </Link>
           </motion.div>

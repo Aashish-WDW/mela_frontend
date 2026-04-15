@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const Footer = () => (
-  <footer className="bg-[#111111] text-zinc-400 pb-12 pt-20 mt-20">
+  <footer className="bg-[#111111] text-zinc-400 pb-12 pt-20">
     <div className="container-ismart">
       <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-2">
